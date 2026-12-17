@@ -39,11 +39,11 @@ const FILLER_STAKE = LAMPORTS_PER_SOL / 40n; // 0.025 SOL late filler stake
 const MIN_BUY = LAMPORTS_PER_SOL / 50n; // 0.02 SOL: safely above the 0.01 round-trip floor
 const FLOW_WINDOW_SLOTS = 90; // recent-flow window (~36 s at 0.4 s/slot)
 const PRICE_WINDOW_SLOTS = 60; // momentum lookback
-const TAKE_PROFIT = 1.35; // sell at +28% versus entry price
-const STOP_LOSS = 0.92; // sell at -12%
-const TRAIL_ARM = 1.14; // trailing exit arms once +14% was seen
+const TAKE_PROFIT = 1.16; // sell at +28% versus entry price
+const STOP_LOSS = 0.94; // sell at -12%
+const TRAIL_ARM = 1.08; // trailing exit arms once +14% was seen
 const TRAIL_GIVEBACK = 0.92; // ...and fires on an 8% drop from the peak
-const TIME_STOP_SLOTS = 420; // ~4.3 minutes max hold
+const TIME_STOP_SLOTS = 300; // ~4.3 minutes max hold
 const BUY_SLIPPAGE_BPS = 1500;
 const SELL_SLIPPAGE_BPS = 2500;
 
