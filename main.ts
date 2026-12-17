@@ -34,16 +34,16 @@
 import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
 // ---- tunables -------------------------------------------------------------
-const STAKE = LAMPORTS_PER_SOL / 14n; // ~0.071 SOL normal stake
+const STAKE = LAMPORTS_PER_SOL * 15n / 100n; // ~0.071 SOL normal stake
 const FILLER_STAKE = LAMPORTS_PER_SOL / 40n; // 0.025 SOL late filler stake
 const MIN_BUY = LAMPORTS_PER_SOL / 50n; // 0.02 SOL: safely above the 0.01 round-trip floor
 const FLOW_WINDOW_SLOTS = 90; // recent-flow window (~36 s at 0.4 s/slot)
 const PRICE_WINDOW_SLOTS = 60; // momentum lookback
-const TAKE_PROFIT = 1.16; // sell at +28% versus entry price
-const STOP_LOSS = 0.94; // sell at -12%
-const TRAIL_ARM = 1.08; // trailing exit arms once +14% was seen
+const TAKE_PROFIT = 1.40; // sell at +28% versus entry price
+const STOP_LOSS = 0.90; // sell at -12%
+const TRAIL_ARM = 1.18; // trailing exit arms once +14% was seen
 const TRAIL_GIVEBACK = 0.92; // ...and fires on an 8% drop from the peak
-const TIME_STOP_SLOTS = 300; // ~4.3 minutes max hold
+const TIME_STOP_SLOTS = 600; // ~4.3 minutes max hold
 const BUY_SLIPPAGE_BPS = 1500;
 const SELL_SLIPPAGE_BPS = 2500;
 
@@ -248,9 +248,9 @@ await runBot({
         const ago = priceAgo(w, slot);
         const momentum = ago && ago > 0 ? price / ago : 1;
 
-        const minBuySol = relax === 2 ? 0.5 : relax === 1 ? 1.5 : 3.0;
-        const minBuyers = relax === 2 ? 3 : relax === 1 ? 5 : 7;
-        const minMomentum = relax === 2 ? 1.02 : relax === 1 ? 1.06 : 1.10;
+        const minBuySol = relax === 2 ? 0.5 : relax === 1 ? 2.5 : 6.0;
+        const minBuyers = relax === 2 ? 3 : relax === 1 ? 6 : 10;
+        const minMomentum = relax === 2 ? 1.02 : relax === 1 ? 1.08 : 1.15;
         const maxSellRatio = relax === 2 ? 0.7 : relax === 1 ? 0.45 : 0.35;
 
         if (buySol < minBuySol) continue;
