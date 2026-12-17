@@ -1,5 +1,11 @@
 # Pump.fun 6H Paper Sprint (Dec 17) — flow-momentum scalper
 
+![make.fun bounty](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg)
+![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/jxjxjsj857-alt/pump6h-flow-momentum-dec17/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/jxjxjsj857-alt/pump6h-flow-momentum-dec17/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123
+
 Deterministic paper-trading bot for make.fun's `pumpfun-replay/v2` harness
 (10 SOL paper capital, 6-hour Pump.fun bonding-curve replay, ranked by net PnL).
 
