@@ -10,8 +10,8 @@ Deterministic paper-trading bot for make.fun's `pumpfun-replay/v2` harness
 - Buys only when buy flow dominates, several distinct buyers are active, price
   is rising but not yet parabolic, and the 1%-of-real-reserve order cap allows
   a stake safely above the 0.01 SOL round-trip floor.
-- Exits on take-profit (+28%), stop-loss (-12%), a trailing give-back after
-  +14%, a heavy sell-flow flip, or a ~650-slot time stop — whichever is first.
+- Exits on take-profit (+40%), stop-loss (-10%), a trailing give-back after
+  +18%, a heavy sell-flow flip, or a ~600-slot time stop — whichever is first.
 - One position per mint ever; the five position slots recycle into fresh coins.
 - If distinct traded coins fall behind the pace needed for the 20-coin
   guardrail, entry thresholds relax in steps and the stake shrinks.

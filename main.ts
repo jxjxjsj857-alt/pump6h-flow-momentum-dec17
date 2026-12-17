@@ -34,7 +34,7 @@
 import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
 // ---- tunables -------------------------------------------------------------
-const STAKE = LAMPORTS_PER_SOL / 10n; // ~0.071 SOL normal stake
+const STAKE = LAMPORTS_PER_SOL / 10n; // 0.10 SOL normal stake
 const FILLER_STAKE = LAMPORTS_PER_SOL / 40n; // 0.025 SOL late filler stake
 const MIN_BUY = LAMPORTS_PER_SOL / 50n; // 0.02 SOL: safely above the 0.01 round-trip floor
 const FLOW_WINDOW_SLOTS = 90; // recent-flow window (~36 s at 0.4 s/slot)
